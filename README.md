@@ -11,8 +11,10 @@ The aim is to explain how the frontend and backend work together to create a com
 Team Members
 
  Student ID and Assigned Topic 
- 73414  A02 – Angular Frontend with a Java REST Backend |
- 73198  A12 – Quarkus: Building and Deploying a Java REST Application |
+ 
+ 73414  A02 – Angular Frontend with a Java REST Backend 
+ 
+ 73198  A12 – Quarkus: Building and Deploying a Java REST Application 
 
 Presentation Structure
 
